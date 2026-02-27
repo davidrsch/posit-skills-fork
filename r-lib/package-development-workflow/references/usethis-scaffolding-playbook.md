@@ -57,7 +57,7 @@ These are often used repeatedly as the package evolves:
 - `usethis::use_vignette("topic")` (new vignette)
 
 Many setup-like helpers are also safe to re-run when you want to restore default
-structure (e.g., updating ignore files) — `usethis` typically detects existing
+structure (e.g., updating ignore files) - `usethis` typically detects existing
 state.
 
 That said, there are a few helpers where re-running changes semantics (e.g.
